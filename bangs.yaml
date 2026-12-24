@@ -362,6 +362,12 @@ AliExpress:
   description: 'Global e-commerce platform'
   category: 'Shopping'
 
+PriceInfo Germany:
+  bang: 'pide'
+  url: 'https://de.priceinfo.eu/search?q={}'
+  description: 'Look up electronics by model and compare listed offers in Germany'
+  category: 'Shopping'
+
 # ================================================================================ 
 # Images
 # ================================================================================ 
